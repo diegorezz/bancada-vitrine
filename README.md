@@ -4,7 +4,7 @@ Plataforma web de estudos de TI em formato de ensino a distância: programação
 
 **Acesse sem login:** https://bancada.hudsondygory.workers.dev
 
-As trilhas, os simulados e os exercícios são abertos. Apenas o chat com o agente de IA pede conta.
+As trilhas, os simulados e os exercícios são abertos. O agente de IA também pode ser testado sem conta, no modo visitante: só texto, 5 mensagens por dia e sem salvar a conversa.
 
 ## Telas
 
